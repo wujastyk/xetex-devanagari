@@ -1,5 +1,7 @@
-xetex-devanagari 1.0
+xetex-devanagari 1.1
 ====================
+
+2021-10-19 Updated `RomDev.map` and `.tec` to most recent versions.  (See file header in `.map` for details.)
 
 2017-04-23, Dominik Wujastyk: I've incremented the release to 1.0, since this package has been in use for several years without updates.  Not to say it's perfect, but it's moved from beta to stable release.
 
@@ -59,7 +61,7 @@ For a complete list of Velthuis input scheme see cf. the manual of the Velthuis 
 Usage like:
 
     \documentclass{article}
-
+    
     \usepackage{fontspec}
     \setmainfont[
          Script=Devanagari,
@@ -96,7 +98,7 @@ Input encoding includes:
 Usage like:
 
     \documentclass{article}
-
+    
     \usepackage{fontspec}
     \setmainfont[
         Script=Devanagari,
@@ -146,7 +148,7 @@ Input coding includes (asterisk marks non-standard):
 Usage like:
 
     \documentclass[12pt]{article}
-
+    
     \usepackage{fontspec}
     \setmainfont[
         Script=Devanagari,
@@ -191,7 +193,7 @@ Input coding includes Unicode entities representing the International Alphabet o
 Usage like:
 
     \documentclass{article}
-
+    
     \usepackage{fontspec}
     \setmainfont[
         Script=Devanagari,
