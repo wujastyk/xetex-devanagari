@@ -25,7 +25,7 @@
 ; TECkit mapping for Unicode romanised Skt. to DN conversion
 ; v0.2 Updated March 23, 2010 9:53:03 PM EDT
 
-LHSName "UNICODE"
+LHSName "UNICODE"urukrama:master
 RHSName "UNICODE"
 
 Define NUL U+007F
