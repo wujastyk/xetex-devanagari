@@ -1,3 +1,15 @@
+EncodingName  "IAST-Devanagari Latin transliteration to Devanagari"
+DescriptiveName "IAST Latin transliteration to Devanagari"
+Version "1.1"
+Contact "https://github.com/wujastyk/xetex-devanagari"
+RegistrationAuthority "n/a"
+RegistrationName "RomDev"
+Copyright "(c) 2021 Daniel Stender and Somdev Vasudev and Dominik Wujastyk"
+
+; changelog:
+;
+; 2021-11-01 added jihvamūlīya and upadhmanīya 
+;
 ; 2021-10-19 added the changes from urukrama at Github, adding 
 ;  - the devanagari abbreviation sign and
 ;  - initial aṃ, avagraha and anusvara and om symbol  
@@ -17,7 +29,7 @@
 ; 
 ; Outstanding is support for Vedic accents.
 ; 
-
+;
 ; The older file header from the version released on Somdev's
 ; <a =href"https://web.archive.org/web/20101017085126/http://sarasvatam.blogspot.com/2010/03/updated-teckit-romdev.html">Sārasvataṃ Cakṣuḥ</a> blog, March 2010:
 ; An updated version of my earlier RomDev.map file that now supports Prakrit. You can use diaereses (gaa = gaä) and 
@@ -25,7 +37,10 @@
 ; TECkit mapping for Unicode romanised Skt. to DN conversion
 ; v0.2 Updated March 23, 2010 9:53:03 PM EDT
 
-LHSName "UNICODE"urukrama:master
+
+
+
+LHSName "UNICODE"
 RHSName "UNICODE"
 
 Define NUL U+007F
@@ -226,6 +241,15 @@ U+015B <> U+0936 U+094D
 U+1E63 <> U+0937 U+094D
 's' <> U+0938 U+094D
 'h' <> U+0939 U+094D
+
+; upadhmanīya and jihvamūlīya
+
+'ḫ' <> U+1CF6   ; upadhmanīya
+'ẖ' <> U+1CF5   ; jihvamūlīya 
+
+;'ḫ' <> U+1CF6 094D ; upadhmanīya
+;'ẖ' <> U+1CF5 094D ; jihvamūlīya 
+
 
 ;avagraha and daṇḍa
 
