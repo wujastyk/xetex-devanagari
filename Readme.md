@@ -1,5 +1,7 @@
-xetex-devanagari 1.1
+xetex-devanagari 1.2
 ====================
+
+2021-11-03 commented out lines 198-202 to make aḥ and aṃ work as expected. 
 
 2021-10-19 Updated `RomDev.map` and `.tec` to most recent versions.  (See file header in `.map` for details.)
 
