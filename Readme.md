@@ -1,5 +1,7 @@
-xetex-devanagari 1.2
+xetex-devanagari 1.3
 ====================
+
+2026-12-05 `RomDev.map`: a word beginning with *aṃ* or *aḥ* (*aṃsa*, *aṃśa*) lost its अ and printed as a bare ◌ं or ◌ः. The rules for a final *-aṃ*/*-aḥ* now apply only after a consonant.
 
 2021-11-03 commented out lines 198-202 to make aḥ and aṃ work as expected. 
 

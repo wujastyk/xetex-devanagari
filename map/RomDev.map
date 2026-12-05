@@ -1,12 +1,15 @@
 EncodingName  "IAST-Devanagari Latin transliteration to Devanagari"
 DescriptiveName "IAST Latin transliteration to Devanagari"
-Version "1.1"
+Version "1.2"
 Contact "https://github.com/wujastyk/xetex-devanagari"
 RegistrationAuthority "n/a"
 RegistrationName "RomDev"
 Copyright "(c) 2021 Daniel Stender and Somdev Vasudev and Dominik Wujastyk"
 
 ; changelog:
+;
+; 2026-12-05 word-initial aṃ and aḥ (aṃsa, aṃśa) now give अं, अः; before,
+;  the अ was lost because the rules for -aṃ/-aḥ also fired at the start of a word.
 ;
 ; 2021-11-01 added jihvamūlīya and upadhmanīya 
 ;
@@ -194,9 +197,9 @@ U+0061 U+1E43 / U+0061 _ <> U+0905 U+0902 ;aaṃ
 U+0061 U+1E25 / [rMedVow] _ <> U+0905 U+0903 ;Vaḥ
 U+0061 U+1E25 / U+0061 _ <> U+0905 U+0903 ;aaḥ
 
-U+0061 U+1E43 / ^[rMedVow] _ <> U+0902 ;aṃ
-U+0061 U+1E43 / ^U+0061 _ <> U+0902 ;aṃ
-U+0061 U+1E25 <> U+0903 ;aḥ
+; after a consonant only: word-initial aṃ/aḥ (aṃsa, aṃśa) keep their अ
+U+0061 U+1E43 / [rCons] _ <> U+0902 ;Caṃ
+U+0061 U+1E25 / [rCons] _ <> U+0903 ;Caḥ
 
 'A' U+1E43 <> U+0905 U+0902 ; ugly fix for initial aṃ
 
