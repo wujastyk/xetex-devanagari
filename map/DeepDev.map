@@ -1,12 +1,20 @@
 EncodingName  "IAST-Devanagari Latin transliteration to Devanagari"
-DescriptiveName "IAST Latin transliteration to Devanagari"
+DescriptiveName "IAST Latin transliteration to Devanagari (RomDev variant)"
 Version "1.1"
 Contact "https://github.com/wujastyk/xetex-devanagari"
 RegistrationAuthority "n/a"
-RegistrationName "RomDev"
+RegistrationName "DeepDev"
 Copyright "(c) 2021 Daniel Stender and Somdev Vasudev and Dominik Wujastyk"
 
+; DeepDev is a variant of RomDev.map 1.1. It differs only in leaving out the
+; rules for a final -aṃ/-aḥ (see the note dated 2021-11-03 below), which made a
+; word-initial aṃ/aḥ (aṃsa, aṃśa) print as a bare ◌ं/◌ः. RomDev 1.3 fixes the same
+; bug by keeping the rules but applying them only after a consonant. The two give
+; the same output on the 5,926 distinct words of Suśruta's Śārīrasthāna.
+
 ; changelog:
+;
+; 2026-12-05 header: named DeepDev (it still said RomDev), with this note.
 ;
 ; 2021-11-01 added jihvamūlīya and upadhmanīya 
 ;

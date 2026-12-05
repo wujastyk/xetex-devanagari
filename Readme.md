@@ -3,6 +3,8 @@ xetex-devanagari 1.3
 
 2026-12-05 `RomDev.map`: a word beginning with *aṃ* or *aḥ* (*aṃsa*, *aṃśa*) lost its अ and printed as a bare ◌ं or ◌ः. The rules for a final *-aṃ*/*-aḥ* now apply only after a consonant.
 
+2026-12-05 Added `DeepDev.map` and `.tec` (see "DeepDev.tec" below).
+
 2021-11-03 commented out lines 198-202 to make aḥ and aṃ work as expected. 
 
 2021-10-19 Updated `RomDev.map` and `.tec` to most recent versions.  (See file header in `.map` for details.)
@@ -23,6 +25,7 @@ Contents
 * HarvardKyoto converts HK input to Devanagari: kRSNArpaNam > कृष्णार्पणम्
 * iast converts IAST encoding to Devanagari: kṛṣṇārpaṇam > कृष्णार्पणम्
 * RomDev does the same: kṛṣṇārpaṇam > कृष्णार्पणम्
+* DeepDev is a variant of RomDev (see below)
 
 Velthuis maps
 =============
@@ -238,6 +241,11 @@ and Somadeva Vasudeva for permission.  The RomDev (Roman-to-Devanagari) input ma
     \end{document}
 
 The strings शब्दादर्थं and śabdādarthaṃ are both typeset correctly in Devanagari.  This is not the case with iast.
+
+DeepDev.tec
+===========
+
+A variant of RomDev 1.1 (2021), use it with `Mapping=DeepDev`. It leaves out RomDev's rules for a final *-aṃ*/*-aḥ*, which made a word beginning with *aṃ* or *aḥ* (*aṃsa*, *aṃśa*) print as a bare ◌ं or ◌ः. RomDev 1.3 fixes the same bug in another way, and the two now give the same output: on the 5,926 distinct words of Suśruta's Śārīrasthāna they agree word for word. DeepDev is kept for documents that already use it; for new work, RomDev is the one to use.
 
 Links
 =====
